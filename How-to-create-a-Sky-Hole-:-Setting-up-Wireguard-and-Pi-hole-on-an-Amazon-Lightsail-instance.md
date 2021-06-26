@@ -1,11 +1,15 @@
-### Lightsail Setup
+### Lightsail
+
+attach a static IP to your instance
 
 Don't forget to forward port 51820 on your Lightsail Instance
 ```
 Custom	UDP  51820   Any IPv4 address
 ```
 
-### Wireguard Setup
+### Wireguard
+
+ssh on into your Lightsail
 
 ```
 sudo -i
