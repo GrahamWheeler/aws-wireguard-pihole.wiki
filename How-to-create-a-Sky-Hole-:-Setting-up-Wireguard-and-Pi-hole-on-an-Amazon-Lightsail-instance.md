@@ -66,16 +66,14 @@ Enter the ipv4-gateway you noted down
 <img src="https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/c06d7c2e6bfaf7b103c81195f4feabc18c8cd40a/pihole-wireguard-5.webp" width="600">
 
 
-### Generate Wireguard Client Config File
+### Generating more Wireguard Client Config Files
 
 Run
 ```
 bash wireguard-install.sh
 ```
 
-Configure Wireguard to use Pi-hole DNS
-
-Edit your wireguard client conf file and update the DNS servers setting with Pi-hole internal address. In my case it is 10.7.0.1
+Remember to edit your wireguard client conf file and update the DNS servers setting with Pi-hole internal address. In my case it is 10.7.0.1
 ```
 vi /root/client.conf
 ```
