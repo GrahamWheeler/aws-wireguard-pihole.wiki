@@ -1,5 +1,9 @@
 ### Lightsail
 
+Create a Ubuntu 20 instance
+
+Setup keys for ssh
+
 Attach a static IP to your instance
 
 Forward port 51820
