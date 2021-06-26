@@ -61,7 +61,7 @@ Restart Wireguard services with
 systemctl restart wg-quick@wg0.service
 ```
 
-### Pi-hole Setup
+### Pi-hole
 
 Note down Wireguard’s IP
 ```
