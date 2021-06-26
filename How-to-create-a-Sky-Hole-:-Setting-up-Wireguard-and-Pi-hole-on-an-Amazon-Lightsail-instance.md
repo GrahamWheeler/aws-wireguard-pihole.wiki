@@ -19,38 +19,8 @@ then
 ```
 wget https://git.io/wireguard -O wireguard-install.sh && bash wireguard-install.sh
 ```
-```
-Welcome to this WireGuard road warrior installer!
 
-I need to ask you a few questions before starting setup.
-
-You can use the default options and just press enter if you are ok with them.
-
-What IPv4 address should the WireGuard server use?
-      1) Your IPv4 address should show up here
-      2) other local IP
- IPv4 address [1]: 1
-
-What port do you want WireGuard listening to?
-Port [51820]: 51820
-
-Tell me a name for the first client.
-Client name [client]: client
-
-Which DNS do you want to use for this client?
-    1) Current system resolvers
-    2) 1.1.1.1
-    3) Google
-    4) OpenDNS
-    5) NTT
-    6) AdGuard
-DNS [1]: 2
-
-We are ready to set up your WireGuard server now.
-Press any key to continue...
-```
-
-unfortunately no option to use custom DNS yet we'll fix that later
+You can use the default options and just press enter if you are ok with them. Unfortunately no option to use custom DNS yet. Pick whatever you like and we can change that later.
 
 Wireguard should've started automatically after you ran the script. You can confirm this with
 ```
