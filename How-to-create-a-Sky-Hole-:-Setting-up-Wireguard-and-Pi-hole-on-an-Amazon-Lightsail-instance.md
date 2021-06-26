@@ -1,4 +1,9 @@
-first
+Don't forget to forward port 51820 on your Lightsail Instance
+```
+Custom	UDP  51820   Any IPv4 address
+```
+
+
 ```
 sudo -i
 ```
