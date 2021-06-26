@@ -80,21 +80,21 @@ Run this script
 ```
 curl -sSL https://install.pi-hole.net | bash
 ```
-
-![](https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/c27ee58c8c4040aceb50cefae89f4008e9107125/pihole-wireguard-2.webp)
-
 **select wg0 as the interface**
 
+<img src="https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/c27ee58c8c4040aceb50cefae89f4008e9107125/pihole-wireguard-2.webp" width="600">
 
 Choose the DNS provider Pi-hole will use.
 
-![](https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/c06d7c2e6bfaf7b103c81195f4feabc18c8cd40a/pihole-wireguard-5.webp)
 
 **choose no so we can assign our internal address which is 10.7.0.1.**
 
 Enter 10.7.0.1/24. This is the static address VPN will use to talk to Pi-hole
 
 Enter the ipv4-gateway you noted down
+
+<img src="https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/c06d7c2e6bfaf7b103c81195f4feabc18c8cd40a/pihole-wireguard-5.webp" width="600">
+
 
 ### Generate Wireguard Client Config File
 
