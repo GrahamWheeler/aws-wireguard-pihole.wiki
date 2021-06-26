@@ -2,6 +2,8 @@
 
 attach a static IP to your instance
 
+<img src="https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/005485b5f54fa4b4e2c6183f1df83333d9cbf909/Screen%20Shot%202021-06-26%20at%2011.44.38%20AM.png" width="600">
+
 Don't forget to forward port 51820 on your Lightsail Instance
 ```
 Custom	UDP  51820   Any IPv4 address
