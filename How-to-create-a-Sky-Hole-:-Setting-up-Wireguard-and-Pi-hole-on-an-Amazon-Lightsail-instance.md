@@ -20,7 +20,7 @@ then
 wget https://git.io/wireguard -O wireguard-install.sh && bash wireguard-install.sh
 ```
 
-You can use the default options and just press enter if you are ok with them. Unfortunately no option to enter custom DNS servers here. Pick whatever you like for now and you can change it later.
+You can use the default options and just press enter if you are ok with them. Unfortunately no option to enter custom DNS servers here. Pick something for now and you can change it later.
 
 Wireguard should've started automatically after you ran the script. You can confirm this with
 ```
