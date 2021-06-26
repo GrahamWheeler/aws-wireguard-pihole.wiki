@@ -1,9 +1,12 @@
+### Lightsail Setup
+
 Don't forget to forward port 51820 on your Lightsail Instance
 ```
 Custom	UDP  51820   Any IPv4 address
 ```
 
-ssh into your instance and
+### Wireguard Setup
+
 ```
 sudo -i
 ```
@@ -83,39 +86,6 @@ Choose the DNS provider Pi-hole will use.
 Enter 10.7.0.1/24. This is the static address VPN will use to talk to Pi-hole
 
 Enter the ipv4-gateway you noted down
-
-# Test DNS settings
-
-Run this script
-```
-host google.com 10.7.0.1
-```
-Expected output
-```
-Output from host google.com 10.7.0.1
-google.com has address 172.217.0.46
-google.com has IPv6 address 2607:f8b0:4005:80b::200e
-google.com mail is handled by 10 aspmx.l.google.com.
-google.com mail is handled by 20 alt1.aspmx.l.google.com.
-google.com mail is handled by 30 alt2.aspmx.l.google.com.
-google.com mail is handled by 40 alt3.aspmx.l.google.com.
-google.com mail is handled by 50 alt4.aspmx.l.google.com.
-Our Wireguard + Pi-hole still see google.com’s public IPs properly
-```
-This time run
-```
-host pagead2.googlesyndication.com
-```
-
-expected output
-```
-Output from host pagead2.googlesyndication.com
-pagead2.googlesyndication.com has address 0.0.0.0
-pagead2.googlesyndication.com has IPv6 address ::
-pagead2.googlesyndication.com is an alias for pagead46.l.doubleclick.net.
-Pi-hole blocked pagead2.googlesyndication.com as the domain is in its blacklist.
-```
-
 
 ### Generate Wireguard Client Config File
 
