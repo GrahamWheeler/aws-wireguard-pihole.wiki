@@ -81,6 +81,7 @@ Run this script
 curl -sSL https://install.pi-hole.net | bash
 ```
 
+![](https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/c27ee58c8c4040aceb50cefae89f4008e9107125/pihole-wireguard-2.webp)
 **select wg0 as the interface**
 
 Choose the DNS provider Pi-hole will use.
