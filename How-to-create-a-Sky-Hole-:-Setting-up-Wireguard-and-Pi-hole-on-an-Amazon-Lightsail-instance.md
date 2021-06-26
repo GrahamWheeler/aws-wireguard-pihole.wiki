@@ -1,8 +1,8 @@
 ### Lightsail
 
-attach a static IP to your instance
+Attach a static IP to your instance
 
-Don't forget to forward port 51820 on your Lightsail Instance
+Forward port 51820
 ```
 Custom	UDP  51820   Any IPv4 address
 ```
@@ -20,7 +20,7 @@ then
 wget https://git.io/wireguard -O wireguard-install.sh && bash wireguard-install.sh
 ```
 
-You can use the default options and just press enter if you are ok with them. Unfortunately no option to use custom DNS yet. Pick whatever you like and we can change that later.
+You can use the default options and just press enter if you are ok with them. Unfortunately no option to use custom DNS server here. Pick whatever you like for now and you can change it later.
 
 Wireguard should've started automatically after you ran the script. You can confirm this with
 ```
@@ -56,7 +56,6 @@ curl -sSL https://install.pi-hole.net | bash
 <img src="https://github.com/GrahamWheeler/aws-wireguard-pihole/blob/c27ee58c8c4040aceb50cefae89f4008e9107125/pihole-wireguard-2.webp" width="600">
 
 Choose the DNS provider Pi-hole will use.
-
 
 **choose no so we can assign our internal address which is 10.7.0.1.**
 
