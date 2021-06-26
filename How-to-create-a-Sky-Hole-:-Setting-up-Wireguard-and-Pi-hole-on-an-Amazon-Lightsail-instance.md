@@ -6,7 +6,7 @@ Setup keys for ssh
 
 Attach a static IP to your instance
 
-Forward port 51820
+Forward port 51820 for WireGuard
 ```
 Custom	UDP  51820   Any IPv4 address
 ```
